@@ -97,3 +97,35 @@ Both scales use exactly the same notes.
 `;
 
 }
+function renderNashville(scale){
+
+document.getElementById("nashville").innerHTML=
+
+`
+
+<div class="noteChip">
+1 = ${scale[0]}
+</div>
+
+<div class="noteChip">
+4 = ${scale[3]}
+</div>
+
+<div class="noteChip">
+5 = ${scale[4]}
+</div>
+
+<div class="noteChip">
+6m = ${scale[5]}m
+</div>
+
+<p>
+
+Songs often stay the same numerically
+even when the key changes.
+
+</p>
+
+`;
+
+}
