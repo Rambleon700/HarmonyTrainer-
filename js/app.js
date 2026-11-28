@@ -129,3 +129,60 @@ even when the key changes.
 `;
 
 }
+function renderHarmonyMap(){
+
+document.getElementById("harmonyMap").innerHTML=
+
+`
+
+<div class="chordCard home">
+
+🟩 HOME
+
+<br>
+
+I • iii • vi
+
+</div>
+
+<div class="chordCard move">
+
+🟦 MOVEMENT
+
+<br>
+
+ii • IV
+
+</div>
+
+<div class="chordCard tension">
+
+🟥 TENSION
+
+<br>
+
+V • vii°
+
+</div>
+
+`;
+
+document.getElementById("functionInfo").innerHTML=
+
+`
+
+<p>
+
+Most songs move:
+
+</p>
+
+<p>
+
+HOME → MOVEMENT → TENSION → HOME
+
+</p>
+
+`;
+
+}
