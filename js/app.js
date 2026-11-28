@@ -186,3 +186,18 @@ HOME → MOVEMENT → TENSION → HOME
 `;
 
 }
+function renderCircle(){
+
+document.getElementById("circle").innerHTML=
+
+CIRCLE_OF_FIFTHS.map(key=>`
+
+<span class="noteChip">
+
+${key}
+
+</span>
+
+`).join('');
+
+}
