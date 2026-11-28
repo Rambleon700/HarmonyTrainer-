@@ -201,3 +201,46 @@ ${key}
 `).join('');
 
 }
+function showProgression(index){
+
+const prog=
+PROGRESSIONS[index];
+
+const scale=
+SCALES[currentKey];
+
+document.getElementById("progressionDisplay").innerHTML=
+
+prog.numerals.map(i=>`
+
+<div class="chordCard">
+
+${NUMERALS[i]}
+
+<br>
+
+${scale[i]}${QUALITIES[i]}
+
+</div>
+
+`).join('');
+
+document.getElementById("progressionInfo").innerHTML=
+
+`
+
+<h3>
+
+${prog.name}
+
+</h3>
+
+<p>
+
+${prog.description}
+
+</p>
+
+`;
+
+}
