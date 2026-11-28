@@ -70,3 +70,30 @@ ${name}
 }
 
 render();
+function renderRelativeMinor(scale){
+
+document.getElementById("relativeMinor").innerHTML=
+
+`
+<h3>${scale[5]}m</h3>
+
+<p>
+
+The relative minor of
+<strong>${currentKey}</strong>
+
+is
+
+<strong>${scale[5]}m</strong>
+
+</p>
+
+<p>
+
+Both scales use exactly the same notes.
+
+</p>
+
+`;
+
+}
